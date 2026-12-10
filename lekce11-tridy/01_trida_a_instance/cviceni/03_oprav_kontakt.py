@@ -12,10 +12,10 @@
 class Kontakt:
     def _init_(jmeno, telefon):
         self.jmeno = jmeno
-        telefon = telefon
+        self.telefon = telefon
 
 
-anna = Kontakt("Anna Nová", "777 123 456")
+anna = Kontakt("Anna Nová", "777 123456")
 print(anna.jmeno)
 print(anna.telefon)
 

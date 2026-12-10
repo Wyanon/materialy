@@ -13,3 +13,23 @@
 #      [ ] nakoupit
 #      [x] zavolat babičce
 #      [ ] uklidit kuchyň
+
+class Ukol:
+    def __init__(self, nazev):
+        self.nazev = nazev
+        self.hotovo = False
+
+    def splnit(self):
+        self.hotovo = True
+
+    def vypis(self):
+        check = "x" if self.hotovo else " "
+        print(f"[{check}] {self.nazev}")
+
+ukol1 = Ukol("nakoupit")
+ukol2 = Ukol("zavolat babičce") 
+ukol3 = Ukol("uklidit kuchyň")
+ukol2.splnit()  
+ukol1.vypis()
+ukol2.vypis()
+ukol3.vypis()
